@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 40px;
+}
+
+#tooltip {
+    position: absolute;
+    display: none;
+    background: white;
+    border: 1px solid #999;
+    padding: 8px;
+}
+
+#populationButton,
+#housingButton,
+#explorationButton {
+    padding: 12px 24px;
+    margin: 10px;
+    border-radius: 5px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#populationButton:hover,
+#housingButton:hover,
+#explorationButton:hover {
+    opacity: 0.6
+}
+#populationButton {background: purple}
+#housingButton {background: orange}
+#explorationButton {background: blue}

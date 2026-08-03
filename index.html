@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>City Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+
+<body>
+    <h1>City Dynamics Visualizer</h1>
+    <p id="overview">This narrative visualization examines how population trends differ across major
+    U.S. cities and how recent growth or decline relates to housing costs. The first scene provides an overview of
+    population changes between the years 2020-2025. Cities with very high populations were excluded from the first scene to improve chart readability,
+     these cities can be explored in the third scene. The second scene provides a look at how population 
+    growth relates to median house prices. The final scene allows for exploration into individual cities, details can be
+     obtained through city selection and hovering over chart points. Data was collected from the U.S. Census Bureau. Select a button below to change the scene! </p>
+    <h2 id="sceneTitle"></h2>
+    <div id="cityControls">
+        <label for="citySelect">Choose a city:</label>
+        <select id="citySelect"></select>
+    </div>
+
+    <div id="citySummary"></div>
+    <svg id="chart" width="1000" height="600"></svg>
+    <div>
+    <button id="populationButton">Population</button>
+    <button id="housingButton">Housing</button>
+    <button id="explorationButton">Exploration</button>
+    </div>
+
+    <div id="tooltip"></div>
+    <script src="d3_script.js"></script>
+</body>
+</html>
