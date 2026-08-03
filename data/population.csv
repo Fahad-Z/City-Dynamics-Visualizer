@@ -1,0 +1,61 @@
+City,State,Year,Population
+Austin,Texas,2020,962163
+Austin,Texas,2021,966501
+Austin,Texas,2022,978358
+Austin,Texas,2023,990110
+Austin,Texas,2024,998607
+Austin,Texas,2025,1002632
+Phoenix,Arizona,2020,1612458
+Phoenix,Arizona,2021,1624582
+Phoenix,Arizona,2022,1640910
+Phoenix,Arizona,2023,1648671
+Phoenix,Arizona,2024,1662324
+Phoenix,Arizona,2025,1665481
+Raleigh,North Carolina,2020,466310
+Raleigh,North Carolina,2021,471981
+Raleigh,North Carolina,2022,475226
+Raleigh,North Carolina,2023,490503
+Raleigh,North Carolina,2024,499017
+Raleigh,North Carolina,2025,506306
+Nashville,Tennessee,2020,689780
+Nashville,Tennessee,2021,676133
+Nashville,Tennessee,2022,686747
+Nashville,Tennessee,2023,696121
+Nashville,Tennessee,2024,711830
+Nashville,Tennessee,2025,721074
+Charlotte,North Carolina,2020,874907
+Charlotte,North Carolina,2021,882504
+Charlotte,North Carolina,2022,898017
+Charlotte,North Carolina,2023,918270
+Charlotte,North Carolina,2024,944053
+Charlotte,North Carolina,2025,964784
+Denver,Colorado,2020,717680
+Denver,Colorado,2021,712156
+Denver,Colorado,2022,716800
+Denver,Colorado,2023,726763
+Denver,Colorado,2024,741591
+Denver,Colorado,2025,740613
+Chicago,Illinois,2020,2741640
+Chicago,Illinois,2021,2705934
+Chicago,Illinois,2022,2680609
+Chicago,Illinois,2023,2698758
+Chicago,Illinois,2024,2726332
+Chicago,Illinois,2025,2731585
+Detroit,Michigan,2020,638419
+Detroit,Michigan,2021,635046
+Detroit,Michigan,2022,634219
+Detroit,Michigan,2023,637452
+Detroit,Michigan,2024,644035
+Detroit,Michigan,2025,649095
+New York City,New York,2020,8751188
+New York City,New York,2021,8447958
+New York City,New York,2022,8362665
+New York City,New York,2023,8433834
+New York City,New York,2024,8596825
+New York City,New York,2025,8584629
+San Francisco,California,2020,875139
+San Francisco,California,2021,816169
+San Francisco,California,2022,813266
+San Francisco,California,2023,816926
+San Francisco,California,2024,820945
+San Francisco,California,2025,826079

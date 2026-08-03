@@ -1,0 +1,11 @@
+City,State,Year,MedianHomeValue,MedianHouseholdIncome,HomeValueToIncomeRatio,MedianMonthlyHousingCost,OwnerOccupiedUnitsWithMortgage,MedianRealEstateTax
+Austin,Texas,2024,591600,175239,3.38,2801,128951,8172
+Charlotte,North Carolina,2024,436200,131509,3.32,2029,141338,2976
+Chicago,Illinois,2024,364700,132668,2.75,2377,352440,5663
+Denver,Colorado,2024,643300,157882,4.07,2591,119629,3121
+Detroit,Michigan,2024,143800,67261,2.14,1228,46532,1867
+Nashville,Tennessee,2024,441900,123773,3.57,1974,116870,2418
+New York City,New York,2024,795400,146084,5.44,3335,596067,6605
+Phoenix,Arizona,2024,476300,121674,3.91,1934,242481,1919
+Raleigh,North Carolina,2024,455200,134182,3.39,2061,78666,3200
+San Francisco,California,2024,1369500,238710,5.74,4000,87660,10000
